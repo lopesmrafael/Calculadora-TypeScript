@@ -1,0 +1,1 @@
+{"version":3,"file":"tela.d.ts","sourceRoot":"","sources":["../../typescript/calculadora/tela.ts"],"names":[],"mappings":"AAAA,MAAM,CAAC,OAAO,OAAO,IAAI;IAGjB,OAAO,CAAC,QAAQ;gBAAR,QAAQ,GAAE,WAAW,GAAG,IAAwC;IAK5E,IAAI,QAAQ,CAAE,KAAK,EAAE,MAAM,EAS1B;IAED,IAAI,QAAQ,IAAK,MAAM,CAEtB;CAEJ"}

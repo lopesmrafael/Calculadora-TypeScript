@@ -1,0 +1,1 @@
+{"version":3,"file":"DataHora.d.ts","sourceRoot":"","sources":["../../typescript/calculadora/DataHora.ts"],"names":[],"mappings":"AAAA,MAAM,CAAC,OAAO,OAAO,QAAQ;IAGrB,OAAO,CAAC,YAAY;IACpB,OAAO,CAAC,YAAY;gBADZ,YAAY,GAAE,cAAc,GAAG,IAA6D,EAC5F,YAAY,GAAE,eAAe,GAAG,IAA+C;IAM3F,UAAU;IAgBV,IAAI,IAAI,CAAC,QAAQ,EAAE,MAAM,EAIxB;IAED,IAAI,IAAI,CAAC,QAAQ,EAAE,MAAM,EAIxB;CAEJ"}
